@@ -1,0 +1,26 @@
+== 01_funnel.sql ==
+      stage  leads
+    enquiry   5500
+demo_booked   3153
+ quote_sent   1643
+   purchase    708
+
+== 02_funnel_dropoff.sql ==
+      stage  leads  dropped_off  drop_off_pct
+    enquiry   5500          NaN           NaN
+demo_booked   3153       2347.0          42.7
+ quote_sent   1643       1510.0          47.9
+   purchase    708        935.0          56.9
+
+== 03_segment_size.sql ==
+company_size  enquiries  purchases  conversion_pct
+       Large        833        191            22.9
+      Medium       1858        257            13.8
+       Small       2809        260             9.3
+
+== 04_segment_channel.sql ==
+   channel  enquiries  purchases  conversion_pct
+  Referral       1289        170            13.2
+  LinkedIn       1446        187            12.9
+Google Ads       1385        178            12.9
+   Website       1380        173            12.5
